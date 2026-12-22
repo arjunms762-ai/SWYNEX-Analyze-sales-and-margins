@@ -19,7 +19,7 @@ These come from 483 valid transactions.
 | `retail-sales-raw.csv` | The input data, unchanged |
 | `retail-analysis.xlsx` | The output: findings, tables, charts, checks, test cases and assumptions |
 | `validation-completed.csv` | Test cases with expected and observed results |
-| `charts-screenshot.png` | Picture of the charts |
+
 
 ## Steps from input to output
 1. The input rows are in the `Raw` tab.
@@ -45,4 +45,7 @@ To check it, open the workbook in Excel or LibreOffice. The test cases were run 
 - Tested with LibreOffice, not Microsoft Excel.
 
 ## Tools
-Python (openpyxl, pandas) built the workbook and LibreOffice checked it. I used Claude (AI) to help prepare this work.
+Tool	Used for
+Excel workbook formulas (such as SUMIFS)	Cleaning checks and totals
+Python (openpyxl, pandas)	Building the workbook and testing the results
+LibreOffice	Recalculating and checking the workbook
